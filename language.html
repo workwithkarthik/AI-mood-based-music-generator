@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Preference</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="language-bg">
+
+<div class="box glass">
+    <h1>🌍 Choose Language</h1>
+    <p>What language songs do you want to listen to?</p>
+
+    <select id="language">
+        <option value="">-- Select Your Language --</option>
+        <option value="Tamil">Tamil</option>
+        <option value="English">English</option>
+        <option value="Telugu">Telugu</option>
+        <option value="Malayalam">Malayalam</option>
+        <option value="Kannada">Kannada</option>
+        <option value="Hindi">Hindi</option>
+        <option value="Marathi">Marathi</option>
+        <option value="Punjabi">Punjabi</option>
+    </select>
+
+    <button onclick="saveLanguage()">Continue to Face ID</button>
+    <button class="danger-btn" onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

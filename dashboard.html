@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard | AI Mood Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-bg">
+
+<div class="dashboard glass">
+    <h1>🎬 AI Mood Music Dashboard</h1>
+    <h2 id="resultTitle">Loading songs...</h2>
+
+    <div class="top-buttons">
+        <button onclick="goToLanguage()">Change Language</button>
+        <button onclick="goToStatus()">View Status</button>
+        <button class="danger-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div id="songCards" class="song-grid"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
